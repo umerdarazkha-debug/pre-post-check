@@ -1,0 +1,57 @@
+{
+  "_note": "checked 2026-11-26. verified:true only where an official page was fetched and states the value. Everything else must be re-checked before relying on it.",
+  "platforms": {
+    "instagram": {
+      "caption_max_chars": 2200, "hashtags_max": 30, "title_max_chars": null,
+      "duration_max_s": 180, "aspect": "vertical",
+      "verified": {"caption_max_chars": false, "hashtags_max": false, "duration_max_s": false, "aspect": false},
+      "source_url": "https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media",
+      "help_url": "https://help.instagram.com/",
+      "note": "2,200 characters / 30 hashtags appear in third-party write-ups of the Graph API caption field. No official Help Center page for Reels length could be fetched."
+    },
+    "tiktok": {
+      "caption_max_chars": 2200, "hashtags_max": null, "title_max_chars": null,
+      "duration_max_s": 600, "aspect": "vertical",
+      "verified": {"caption_max_chars": false, "duration_max_s": false, "aspect": false},
+      "source_url": "https://developers.tiktok.com/doc/content-posting-api-reference-direct-post",
+      "help_url": "https://support.tiktok.com/",
+      "note": "2,200 is the Content Posting API figure as reported by third parties. In-app limit and video length are not published on a page that could be fetched."
+    },
+    "youtube_shorts": {
+      "caption_max_chars": 5000, "hashtags_max": 60, "title_max_chars": 100,
+      "duration_max_s": 180, "aspect": "square_or_vertical",
+      "verified": {"duration_max_s": true, "aspect": true, "caption_max_chars": false, "hashtags_max": false, "title_max_chars": false},
+      "source_url": "https://support.google.com/youtube/answer/15424877",
+      "checked": "2026-11-26",
+      "note": "Square or vertical video up to three minutes counts as a Short (official help page, via search result). Title 100 / description 5000 / 60 hashtags not re-fetched."
+    },
+    "facebook": {
+      "caption_max_chars": 2200, "hashtags_max": null, "title_max_chars": null,
+      "duration_max_s": 90, "aspect": "vertical",
+      "verified": {"caption_max_chars": false, "duration_max_s": false, "aspect": false},
+      "source_url": "https://www.facebook.com/business/help/",
+      "note": "Facebook Reels limits could not be confirmed. Caption value is a conservative working limit, not Facebook's hard limit."
+    },
+    "threads": {
+      "caption_max_chars": 500, "hashtags_max": 1, "title_max_chars": null,
+      "duration_max_s": 300, "aspect": "any",
+      "verified": {"caption_max_chars": false, "hashtags_max": false, "duration_max_s": false},
+      "source_url": "https://developers.facebook.com/docs/threads/",
+      "note": "Threads text limit and one-topic-tag habit are from third-party write-ups. Unconfirmed."
+    },
+    "x": {
+      "caption_max_chars": 280, "caption_max_chars_premium": 25000, "hashtags_max": null, "title_max_chars": null,
+      "duration_max_s": 140, "aspect": "any",
+      "verified": {"caption_max_chars": false, "duration_max_s": false},
+      "source_url": "https://help.x.com/en/using-x/how-to-post",
+      "note": "280 for standard accounts. Use --x-premium for the Premium limit. Video length depends on account type."
+    },
+    "linkedin": {
+      "caption_max_chars": 3000, "hashtags_max": 5, "hashtags_max_kind": "recommended", "title_max_chars": null,
+      "duration_max_s": 600, "aspect": "any",
+      "verified": {"caption_max_chars": false, "hashtags_max": false, "duration_max_s": false},
+      "source_url": "https://www.linkedin.com/help/linkedin/answer/a519834",
+      "note": "3,000 characters and 10 minutes are common figures; the help page could not be confirmed. Hashtag count is advice, not a hard limit."
+    }
+  }
+}

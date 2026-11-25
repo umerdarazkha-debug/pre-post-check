@@ -1,0 +1,54 @@
+{
+  "_note": "AI label rules per platform. triggers = fields in rights.json that make a label needed. checked 2026-11-26.",
+  "platforms": {
+    "instagram": {
+      "triggers": ["realistic_ai_video", "synthetic_voice"],
+      "rule": "Meta may require the AI info label on Facebook, Instagram and Threads for photorealistic video or realistic-sounding audio that was digitally created or altered. Still images are not covered by the requirement. Penalties are possible if a required label is missing.",
+      "action": "Turn on the platform's AI label / disclosure option when posting.",
+      "source_url": "https://www.meta.com/help/artificial-intelligence/1783222608822690/",
+      "verified": true, "checked": "2026-11-26"
+    },
+    "facebook": {
+      "triggers": ["realistic_ai_video", "synthetic_voice"],
+      "rule": "Same Meta rule as Instagram: photorealistic video or realistic-sounding audio made or altered with AI.",
+      "action": "Turn on the platform's AI label / disclosure option when posting.",
+      "source_url": "https://www.meta.com/help/artificial-intelligence/1783222608822690/",
+      "verified": true, "checked": "2026-11-26"
+    },
+    "threads": {
+      "triggers": ["realistic_ai_video", "synthetic_voice"],
+      "rule": "Same Meta rule as Instagram.",
+      "action": "Turn on the platform's AI label / disclosure option when posting.",
+      "source_url": "https://www.meta.com/help/artificial-intelligence/1783222608822690/",
+      "verified": true, "checked": "2026-11-26"
+    },
+    "youtube_shorts": {
+      "triggers": ["realistic_ai_video", "synthetic_likeness", "ai_music", "synthetic_voice_other"],
+      "rule": "Disclose realistic altered or synthetic content: a real person saying or doing something they did not, altered real events or places, realistic scenes that did not happen, or AI music as the main focus. Not needed for obvious animation or fantasy, small edits (captions, upscaling, audio repair), cloning your own voice for voice-overs, or AI help with scripts, titles and thumbnails.",
+      "action": "Set 'AI use' (altered or synthetic content) to Yes in YouTube Studio when uploading.",
+      "source_url": "https://support.google.com/youtube/answer/14328491",
+      "verified": true, "checked": "2026-11-26"
+    },
+    "tiktok": {
+      "triggers": ["realistic_ai_video", "synthetic_likeness", "synthetic_voice"],
+      "rule": "TikTok asks creators to label realistic AI-generated content. The help page could not be read in full.",
+      "action": "Turn on the AI-generated content label when posting.",
+      "source_url": "https://www.tiktok.com/support/faq_detail?id=7636670084747893268",
+      "verified": false, "checked": "2026-11-26"
+    },
+    "x": {
+      "triggers": [],
+      "rule": "No dedicated creator AI label was found. Check the platform's synthetic and manipulated media policy.",
+      "action": "State in the post that it is AI-made if it could be mistaken for real.",
+      "source_url": "https://help.x.com/en/rules-and-policies/synthetic-manipulated-media-policy",
+      "verified": false, "checked": "2026-11-26"
+    },
+    "linkedin": {
+      "triggers": [],
+      "rule": "No dedicated creator AI label was confirmed. Check LinkedIn's professional community policies.",
+      "action": "State in the post that it is AI-made if it could be mistaken for real.",
+      "source_url": "https://www.linkedin.com/legal/professional-community-policies",
+      "verified": false, "checked": "2026-11-26"
+    }
+  }
+}
